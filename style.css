@@ -1,0 +1,104 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:'Times New Roman', Times, serif;
+}
+body{
+    background-image:linear-gradient(to right ,#f5e042,#d4f542);
+    min-height: 100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    background-color: rgb(216,214,214);
+    box-shadow: rgb(0,0,0) 0px 5px 15px;
+    width:400px;
+}
+.header{
+    color:white;
+    text-align: center;
+    background-color: #2e0845;
+    padding:20px 40px;
+    border-bottom: 2px solid #494748;
+}
+.form{
+    padding:30px 40px;
+}
+.form-group{
+    margin-bottom: 10px;
+    padding-bottom:20px;
+    position:relative;
+}
+.form-group label{
+    display: block;
+    padding-bottom: 5px;
+    font-weight: bold;
+}
+.form-group input{
+    border:2px solid white;
+    display:block;
+    border-radius: 5px;
+    font-size: .8rem;
+    width:100%;
+    padding:9px;
+}
+.form input::placeholder{
+    color:black;
+}
+.form-group i{
+    position:absolute;
+    right:10px;
+    top:35px;
+    visibility: hidden;
+} 
+.form-group span{
+    position:absolute;
+    bottom:0;
+    left:0;
+    font-weight: bold;
+    font-size:1rem;
+    font-style:italic;
+    visibility: hidden;
+}
+.success input{
+    border-color:#32a852;
+}
+.error input {
+    border-color:#eb090d ;
+}
+.error span{
+    visibility: visible;
+    color:#eb090d;
+}
+.success i.ion-checkmark-circled{
+    visibility: visible;
+    color:#32a852;
+}
+.error i.ion-android-alert{
+    visibility: visible;
+    color:#eb090d;
+}
+.form #submit{
+    background-color:#3507eb;
+    border:none;
+    outline:none;
+    color:white;
+    width:100%;
+    padding:15px;
+    font-size:1rem;
+    border-radius: 10px;
+    transition: all .5s;
+}
+.form #submit:hover{
+  background-color: #32a852;
+}
+@media  only screen and(max-width:500px) {
+     .form{
+        width:100%;
+     }
+     .form span{
+        font-size:xx-small ;
+     }
+}
